@@ -1,0 +1,153 @@
+╔══════════════════════════════════════════════════════════════════════════╗
+║                    STRATA CEILING SYSTEMS WEBSITE                        ║
+║                          QUICK START GUIDE                               ║
+╚══════════════════════════════════════════════════════════════════════════╝
+
+📁 YOUR FILES ARE READY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ index.html              (Homepage)
+✅ about.html              (About Us / Company Story)
+✅ products.html           (14-Item Product Catalogue)
+✅ applications.html       (Industries Served)
+✅ gallery.html            (Project Gallery with Lightbox)
+✅ why-choose-us.html      (Competitive Advantage)
+✅ contact.html            (Contact Form, Map, FAQ)
+✅ css/style.css           (Complete Design System)
+✅ js/script.js            (All Interactions & Animations)
+✅ README.md               (Full Documentation)
+
+🚀 HOW TO VIEW THE WEBSITE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Option 1: Local Preview (Easiest)
+  1. Download all files to your computer
+  2. Right-click on index.html
+  3. Open with Chrome, Firefox, Safari, or Edge
+  4. All pages link together — no setup needed
+
+Option 2: Localhost Server
+  1. Open Terminal / Command Prompt in the folder
+  2. Python 3: python -m http.server 8000
+  3. Open browser to http://localhost:8000
+  4. Navigate using the menu
+
+✨ KEY FEATURES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✓ Responsive Design      — Works on mobile, tablet, desktop
+✓ Scroll Animations      — Elements animate in as you scroll
+✓ Animated Counters      — Stats count up on homepage
+✓ Product Filter         — Click to filter by category
+✓ Gallery Lightbox       — Click image → modal opens
+✓ Testimonial Carousel   — Auto-advancing slides
+✓ Contact Form           — Real-time validation
+✓ FAQ Accordion          — Smooth expand/collapse
+✓ Floating WhatsApp      — Quick-access button (bottom-right)
+✓ Back-to-Top Button     — Appears after scrolling
+✓ Sticky Navigation      — Nav bar stays at top
+✓ Mobile Menu            — Hamburger toggle
+
+🎨 DESIGN HIGHLIGHTS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+• Signature Grid Motif    — Ceiling grid pattern reinforces product
+• Premium Color Palette   — Charcoal, Royal Blue, Orange accents
+• Modern Typography       — Poppins (display), Inter (body)
+• Soft Shadows            — Depth without harshness
+• Glassmorphism Effects   — Frosted glass on key elements
+• Micro-interactions      — Smooth hovers, feedback on every click
+
+🔧 QUICK CUSTOMIZATIONS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Change Phone Number:
+  • Find: +919876543210 (appears in multiple files)
+  • Replace with your number
+  • Also update in: contact.html, index.html, footer sections
+
+Change Email:
+  • Find: info@strataceilings.in
+  • Replace with your email
+  • Also update in: footer, contact page
+
+Change Address:
+  • Find: "Plot 14, Industrial Estate, Ahmedabad"
+  • Replace with your actual address
+  • Also update in: contact.html, footer
+
+Change Colors:
+  • Open css/style.css
+  • Look for ":root { --charcoal: #14161c; ... }"
+  • Edit hex values to match your brand
+
+Add Real Product Images:
+  • Replace .ph divs with <img> tags
+  • Add loading="lazy" for performance
+  • Use WebP format for smaller file sizes
+
+📧 DEPLOYMENT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Ready to Go Live?
+
+1. Minify CSS & JS (optional but recommended)
+   • Use tools like: https://www.minifierjs.com/
+
+2. Optimize Images
+   • Compress product photos
+   • Use WebP format where possible
+
+3. Connect to Domain
+   • Upload all files to your hosting
+   • Set index.html as default
+
+4. Add Backend
+   • Contact form currently shows success message
+   • To actually send emails, add a PHP/Node.js backend
+   • Or use Formspree/Netlify Forms
+
+5. Add Analytics
+   • Add Google Analytics tag to all pages
+   • Track visitor behavior, form submissions
+
+📱 BROWSER SUPPORT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✓ Chrome 90+
+✓ Firefox 88+
+✓ Safari 14+
+✓ Edge 90+
+✓ iOS Safari 14+
+✓ Android Chrome
+
+🆘 TROUBLESHOOTING
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Q: Pages don't link together
+A: Make sure all .html files are in the same folder
+
+Q: Styles look broken
+A: Verify css/style.css is in a "css" subfolder
+
+Q: Animations not working
+A: Check that js/script.js is in a "js" subfolder
+
+Q: WhatsApp button doesn't work
+A: Update the phone number in the href
+   Format: https://wa.me/919876543210 (no +, no spaces)
+
+Q: Form doesn't send emails
+A: Current form shows success message only (no backend)
+   To enable email submission, set up a backend service
+
+📞 CONTACT FOR SUPPORT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Website Developed by The Unlock Sales
+https://theunlocksales.in
+
+Questions? Customizations? Backend integration?
+Reach out and we'll help you ship.
+
+═══════════════════════════════════════════════════════════════════════════
